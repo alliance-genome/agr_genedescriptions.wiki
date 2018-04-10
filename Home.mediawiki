@@ -1,6 +1,7 @@
 =Gene descriptions project of the Alliance of Genome Research (AGR)=
 
 Aim: To generate a brief text summary of the current knowledge of a gene based on data present in AGR.
+This documentation aims to record what has been done and how, for current tasks not yet completed see the AGR JIRA site: https://agr-jira.atlassian.net/browse/AGR-787
 
 ==Data categories planned for the gene description==
 # Molecular function/identity (based on GO MF annoations)
@@ -9,7 +10,29 @@ Aim: To generate a brief text summary of the current knowledge of a gene based o
 # Disease associations (based on Disease Ontology (DO) term annotations)
 # Tissue expression 
 
+==Data sources==
+General data source: https://s3.amazonaws.com/mod-datadumps
+
 ==GO module==
+Brief description of algorithm
+
+==Annotation priority by evidence code==
+#Experimental: EXP, IDA, IPI, IMP, IGI, IEP 
+#High-throughput experimental: HTP, HDA, HMP, HGI, HEP
+#Phylogenetic and sequence based analysis: IBA, IBD, ISS, ISO, ISA, ISM
+#Electronic and computational analysis: IEA, RCA
+
+==Sentence templates for GO==
+Function:
+#Exhibits <GO term>
+#A <structural component GO term>
+
+Process:
+
+Component:
+==Annotation exclusions==
+#'NOT' annotations
+
 ====Term exclusions====
 *GO:0008150
 *GO:0003674
@@ -17,6 +40,13 @@ Aim: To generate a brief text summary of the current knowledge of a gene based o
 *GO:0005488
 *GO:0005515
 *GO:0044877
+
+==Term replacements==
+#molting cycle, collagen and cuticulin-based cuticle: molting cycle
+#molting cycle, chitin-based cuticle: molting cycle
+#multicellular organism growth: growth
+#embryo development ending in birth or egg hatching: embryo development
+#synaptic transmission, <some words>: <some words> synaptic transmission
 
 ==Disease module==
 
