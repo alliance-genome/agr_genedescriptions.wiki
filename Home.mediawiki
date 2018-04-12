@@ -2,6 +2,9 @@
 
 Aim: To generate a brief text summary of the current knowledge of a gene based on data present in AGR.
 This documentation aims to record what has been done and how, for current tasks not yet completed see the AGR JIRA site: https://agr-jira.atlassian.net/browse/AGR-787
+
+==Description of algorithm==
+If more than three GO terms are present in the original annotation set, trims terms by finding the Lowest Common Ancestor (LCA) that most represents the terms in the annotation set.
 #In annotation set, if both parents and children are present, removes parents
 # If more than three terms present, finds the most representative Lowest Common Ancestor (LCA)
 # Thresholds set: Distance from root: 3 for Function, 2 for Process and 5 for Component.
