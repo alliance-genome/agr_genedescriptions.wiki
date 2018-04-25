@@ -20,7 +20,7 @@ Writes a gene description based on several types of annotations, eg. GO annotati
 General data source: https://s3.amazonaws.com/mod-datadumps
 
 ==GO module==
-Brief description of algorithm: The algorithm writes a gene description for a gene based on several annotations, eg. GO annotations.  For a given set of GO terms, the algorithm finds the Lowest Common Ancestor (LCA) that is the most representative of the original annotation set of terms.  Trims the number of terms to include only three GO terms per aspect (F, P and C) in the final sentences that describe function, process and cellular localization of a gene.
+For a given set of GO terms, the algorithm finds the Lowest Common Ancestor (LCA) that is the most representative of the original annotation set of terms.  Trims the number of terms to include only three GO terms per aspect (F, P and C) in the sentences that describe function, process and cellular localization of a gene.
 
 ==Annotation priority by evidence code==
 Annotation terms are included according to the following evidence code priority:
