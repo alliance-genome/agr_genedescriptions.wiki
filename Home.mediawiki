@@ -24,10 +24,12 @@ General data source: https://s3.amazonaws.com/mod-datadumps
 Brief description of algorithm: For a given set of GO terms, the algorithm finds the Lowest Common Ancestor (LCA) that is the most representative of the original annotation set of terms.  Trims the number of terms to include only three GO terms per aspect (F, P and C) in the final sentences that describe function, process and cellular localization of a gene.
 
 ==Annotation priority by evidence code==
+Annotation terms are included according to the following evidence code priority:
 #Experimental: EXP, IDA, IPI, IMP, IGI, IEP 
 #High-throughput experimental: HTP, HDA, HMP, HGI, HEP
-#Phylogenetic and sequence based analysis: IBA, IBD, ISS, ISO, ISA, ISM
+#Phylogenetic and sequence based analysis: IBA, IBD, ISS, ISO, ISA, ISM, TSA
 #Electronic and computational analysis: IEA, RCA
+
 
 ==Sentence templates for GO==
 ====Function====
@@ -52,7 +54,7 @@ For GO term: intracellular
 Is <intracellular>
 Predicted to be <intracellular>
 
-==Annotation exclusions==
+==Annotation exclusions (not done yet)==
 #'NOT' annotations
 #terms in the 'do not annotate' file at http://geneontology.org/ontology/subsets/gocheck_do_not_annotate.obo
 
@@ -70,8 +72,6 @@ Predicted to be <intracellular>
 #multicellular organism growth: growth
 #embryo development ending in birth or egg hatching: embryo development
 #synaptic transmission, <some words>: <some words> synaptic transmission
-
-
 
 ==Disease module==
 
