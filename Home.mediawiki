@@ -9,7 +9,6 @@ If more than three GO terms are present in the original annotation set, trims te
 # If more than three terms present, finds the most representative Lowest Common Ancestor (LCA)
 # Thresholds set: Distance from root: 3 for Function, 2 for Process and 5 for Component.
 
-
 ==Data categories planned for the gene description==
 # Molecular function/identity (based on GO MF annoations)
 # Biological processes involved in (based on GO BP annotations)
@@ -21,7 +20,7 @@ If more than three GO terms are present in the original annotation set, trims te
 General data source: https://s3.amazonaws.com/mod-datadumps
 
 ==GO module==
-Brief description of algorithm: For a given set of GO terms, the algorithm finds the Lowest Common Ancestor (LCA) that is the most representative of the original annotation set of terms.  Trims the number of terms to include only three GO terms per aspect (F, P and C) in the final sentences that describe function, process and cellular localization of a gene.
+Brief description of algorithm: The algorithm writes a gene description for a gene based on several annotations, eg. GO annotations.  For a given set of GO terms, the algorithm finds the Lowest Common Ancestor (LCA) that is the most representative of the original annotation set of terms.  Trims the number of terms to include only three GO terms per aspect (F, P and C) in the final sentences that describe function, process and cellular localization of a gene.
 
 ==Annotation priority by evidence code==
 Annotation terms are included according to the following evidence code priority:
